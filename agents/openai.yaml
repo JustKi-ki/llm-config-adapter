@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Config Adapter"
+  short_description: "Audit and adapt project LLM model configuration."
+  default_prompt: "Analyze this project model configuration, explain its compatibility, and ask before changing it."
